@@ -7,7 +7,7 @@
     <description>הרב גלעד שם-טוב - קול הלשון</description>
     <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
     <language>he-il</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:23:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:42:37 +0000</lastBuildDate>
     <item>
       <title>מסר לפרשת וארא - המפתח לעיצוב האישיות</title>
       <description>ווארטים קצרים בפרשת השבוע</description>
@@ -1395,15 +1395,6 @@
       <itunes:duration>00:10:36</itunes:duration>
     </item>
     <item>
-      <title>5דקות פרשה במדבר 3</title>
-      <description>סיפורי צדיקים ומעשיות</description>
-      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
-      <guid isPermaLink="false">41743340</guid>
-      <pubDate>Thu, 29 May 2025 23:31:56 +0300</pubDate>
-      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41743340" length="0" type="audio/mpeg"/>
-      <itunes:duration>00:09:31</itunes:duration>
-    </item>
-    <item>
       <title>מסר לחג השבועות-סוד התכשיטים</title>
       <description>ווארטים קצרים בפרשת השבוע</description>
       <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
@@ -1843,6 +1834,15 @@
       <pubDate>Thu, 03 Sep 2026 15:24:17 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42703963" length="0" type="audio/mpeg"/>
       <itunes:duration>00:06:49</itunes:duration>
+    </item>
+    <item>
+      <title>מסר לפרשת וישב - הכלבים שבדרך למצווה</title>
+      <description>ווארטים קצרים בפרשת השבוע</description>
+      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
+      <guid isPermaLink="false">42936149</guid>
+      <pubDate>Thu, 03 Dec 2026 19:22:23 +0200</pubDate>
+      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42936149" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:10:39</itunes:duration>
     </item>
     <item>
       <title>מסר להושענא רבה - הזדמנות אחרונה לשינוי</title>
