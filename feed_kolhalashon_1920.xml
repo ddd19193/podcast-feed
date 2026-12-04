@@ -7,7 +7,7 @@
     <description>הרב גלעד שם-טוב - קול הלשון</description>
     <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
     <language>he-il</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:42:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:08:57 +0000</lastBuildDate>
     <item>
       <title>מסר לפרשת וארא - המפתח לעיצוב האישיות</title>
       <description>ווארטים קצרים בפרשת השבוע</description>
@@ -646,6 +646,15 @@
       <pubDate>Wed, 04 Jun 2025 01:18:24 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41744685" length="0" type="audio/mpeg"/>
       <itunes:duration>00:15:04</itunes:duration>
+    </item>
+    <item>
+      <title>פרשת וישב נס חנוכה למשפחת ברזל</title>
+      <description>סיפורי צדיקים ומעשיות</description>
+      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
+      <guid isPermaLink="false">42936950</guid>
+      <pubDate>Wed, 02 Dec 2026 10:38:00 +0200</pubDate>
+      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42936950" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:23:17</itunes:duration>
     </item>
     <item>
       <title>מסר לפרשת פנחס - בזיונות מביא ישועות!</title>
@@ -1384,15 +1393,6 @@
       <pubDate>Thu, 29 May 2025 23:36:23 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41743344" length="0" type="audio/mpeg"/>
       <itunes:duration>00:11:39</itunes:duration>
-    </item>
-    <item>
-      <title>5דקות פרשה במדבר 4</title>
-      <description>סיפורי צדיקים ומעשיות</description>
-      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
-      <guid isPermaLink="false">41743343</guid>
-      <pubDate>Thu, 29 May 2025 23:34:41 +0300</pubDate>
-      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41743343" length="0" type="audio/mpeg"/>
-      <itunes:duration>00:10:36</itunes:duration>
     </item>
     <item>
       <title>מסר לחג השבועות-סוד התכשיטים</title>
