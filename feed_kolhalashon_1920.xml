@@ -7,7 +7,7 @@
     <description>הרב גלעד שם-טוב - קול הלשון</description>
     <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
     <language>he-il</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:04:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:17:15 +0000</lastBuildDate>
     <item>
       <title>מסר לפרשת וארא - המפתח לעיצוב האישיות</title>
       <description>ווארטים קצרים בפרשת השבוע</description>
@@ -1332,15 +1332,6 @@
       <itunes:duration>00:07:22</itunes:duration>
     </item>
     <item>
-      <title>מסר לפרשת בחוקותי - כך תתן צדקה בלב שמח!</title>
-      <description>ווארטים קצרים בפרשת השבוע</description>
-      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
-      <guid isPermaLink="false">41735652</guid>
-      <pubDate>Tue, 03 Jun 2025 02:58:46 +0300</pubDate>
-      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41735652" length="0" type="audio/mpeg"/>
-      <itunes:duration>00:06:45</itunes:duration>
-    </item>
-    <item>
       <title>סיפורי ילדים בזכות מה יצחק חלב נהיה מליונר</title>
       <description>סיפורי צדיקים ומעשיות</description>
       <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
@@ -1690,6 +1681,15 @@
       <pubDate>Thu, 10 Jul 2025 10:00:00 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41825452" length="0" type="audio/mpeg"/>
       <itunes:duration>00:03:05</itunes:duration>
+    </item>
+    <item>
+      <title>מסר לפשת מקץ - הרב קו והמעלית, חנוכה</title>
+      <description>ווארטים קצרים בפרשת השבוע</description>
+      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
+      <guid isPermaLink="false">42942348</guid>
+      <pubDate>Thu, 10 Dec 2026 22:32:30 +0200</pubDate>
+      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42942348" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:08:16</itunes:duration>
     </item>
     <item>
       <title>מסר לפרשת נח - מפתח החורבן של דור המבול</title>
