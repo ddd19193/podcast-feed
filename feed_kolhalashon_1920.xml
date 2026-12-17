@@ -7,7 +7,7 @@
     <description>הרב גלעד שם-טוב - קול הלשון</description>
     <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
     <language>he-il</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:24:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:34:53 +0000</lastBuildDate>
     <item>
       <title>מסר לפרשת וארא - המפתח לעיצוב האישיות</title>
       <description>ווארטים קצרים בפרשת השבוע</description>
@@ -646,15 +646,6 @@
       <pubDate>Wed, 04 Jun 2025 01:20:39 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41744690" length="0" type="audio/mpeg"/>
       <itunes:duration>00:14:24</itunes:duration>
-    </item>
-    <item>
-      <title>סיפורי ילדים תעלומה להיכן נוסעים לשבת</title>
-      <description>סיפורי צדיקים ומעשיות</description>
-      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
-      <guid isPermaLink="false">41744685</guid>
-      <pubDate>Wed, 04 Jun 2025 01:18:24 +0300</pubDate>
-      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41744685" length="0" type="audio/mpeg"/>
-      <itunes:duration>00:15:04</itunes:duration>
     </item>
     <item>
       <title>פרשת וישב נס חנוכה למשפחת ברזל</title>
@@ -1600,6 +1591,15 @@
       <pubDate>Thu, 17 Jul 2025 10:00:00 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41832874" length="0" type="audio/mpeg"/>
       <itunes:duration>00:02:44</itunes:duration>
+    </item>
+    <item>
+      <title>פרשת ויגש הכח המסתורי</title>
+      <description>סיפורי צדיקים ומעשיות</description>
+      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
+      <guid isPermaLink="false">42945914</guid>
+      <pubDate>Thu, 17 Dec 2026 14:10:00 +0200</pubDate>
+      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42945914" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:20:58</itunes:duration>
     </item>
     <item>
       <title>5דקות פרשה בראשית 3</title>
