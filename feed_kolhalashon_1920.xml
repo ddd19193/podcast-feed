@@ -7,7 +7,7 @@
     <description>הרב גלעד שם-טוב - קול הלשון</description>
     <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
     <language>he-il</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:21:12 +0000</lastBuildDate>
     <item>
       <title>מסר לפרשת וארא - המפתח לעיצוב האישיות</title>
       <description>ווארטים קצרים בפרשת השבוע</description>
@@ -628,15 +628,6 @@
       <pubDate>Wed, 04 Jun 2025 21:28:19 +0300</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41745492" length="0" type="audio/mpeg"/>
       <itunes:duration>00:12:20</itunes:duration>
-    </item>
-    <item>
-      <title>5דקות פרשה נשא 2</title>
-      <description>סיפורי צדיקים ומעשיות</description>
-      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
-      <guid isPermaLink="false">41744698</guid>
-      <pubDate>Wed, 04 Jun 2025 01:33:32 +0300</pubDate>
-      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/41744698" length="0" type="audio/mpeg"/>
-      <itunes:duration>00:12:33</itunes:duration>
     </item>
     <item>
       <title>פרשת וישב נס חנוכה למשפחת ברזל</title>
@@ -2545,6 +2536,15 @@
       <pubDate>Sat, 20 Dec 2025 22:24:08 +0200</pubDate>
       <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42171366" length="0" type="audio/mpeg"/>
       <itunes:duration>00:34:57</itunes:duration>
+    </item>
+    <item>
+      <title>מסר לעשרה בטבת - ההכרעה בידיים שלנו!</title>
+      <description>ווארטים קצרים בפרשת השבוע</description>
+      <link>https://www.kolhalashon.com/he/regularSite/ravs/1920/1/1</link>
+      <guid isPermaLink="false">42949175</guid>
+      <pubDate>Sat, 19 Dec 2026 22:00:00 +0200</pubDate>
+      <enclosure url="https://www.kolhalashon.com/api/files/GetMp3FileToPlay/42949175" length="0" type="audio/mpeg"/>
+      <itunes:duration>00:04:07</itunes:duration>
     </item>
     <item>
       <title>שמירת הלשון לילדים זיכוי הרבים</title>
